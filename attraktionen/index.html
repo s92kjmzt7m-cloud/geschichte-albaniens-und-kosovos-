@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092b35">
+  <meta name="description" content="Entdecke die schönsten Strände, Berge und historischen Orte Albaniens und Kosovos.">
+  <title>Shqipëri × Kosovë | Orte, die bleiben</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#172328;--cream:#f6f1e7;--muted:#69767a;--sea:#0d6571;--sea2:#b7e5df;--sand:#f4dfb7;--mount:#263b3b;--pine:#6c8c79;--stone:#e8dfce;--wine:#6a292c;--gold:#bd9250;--paper:#f0e5cf;--line:rgba(23,35,40,.13);--shadow:0 18px 55px rgba(20,35,38,.13)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;color:var(--ink);background:var(--cream);font-family:'DM Sans',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button,input{font:inherit}.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:13px clamp(18px,5vw,76px);background:rgba(246,241,231,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.brand{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.11em;font-size:15px}.brand span{color:var(--wine)}.nav{display:flex;gap:25px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav a{opacity:.76}.nav a:hover{opacity:1;color:var(--sea)}.menu-btn{display:none;border:0;background:none;font-size:23px}
+    .hero{min-height:690px;min-height:87svh;position:relative;display:flex;align-items:flex-end;padding:90px clamp(22px,8vw,125px);color:white;overflow:hidden;background:#134b54}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,25,31,.74),rgba(7,42,49,.16) 76%),linear-gradient(0deg,rgba(3,22,29,.7),transparent 60%),url('https://commons.wikimedia.org/wiki/Special:FilePath/Ksamil_beach.jpg?width=1900') center 53%/cover;transform:scale(1.015)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 58%,rgba(255,255,255,.11) 58.2%,transparent 58.6%);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:830px}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700}.hero .eyebrow{color:#c5f1e8}.hero h1{font:700 clamp(46px,8.2vw,104px)/.99 'Playfair Display',serif;letter-spacing:-.04em;margin:19px 0 22px}.hero h1 em{font-weight:500;color:#d0f0e5}.hero p{max-width:570px;color:rgba(255,255,255,.86);font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:2px;background:#d8f0e8;color:#103d43;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:.2s}.btn:hover{transform:translateY(-2px);background:white}.btn.ghost{color:white;background:transparent;border:1px solid rgba(255,255,255,.7)}.hero-note{position:absolute;right:clamp(20px,5vw,70px);bottom:32px;writing-mode:vertical-rl;font-size:10px;letter-spacing:.2em;color:rgba(255,255,255,.72);z-index:1}
+    .intro{padding:90px 22px 76px;text-align:center;max-width:900px;margin:auto}.intro .eyebrow{color:var(--wine)}.intro h2{font:600 clamp(32px,5vw,55px)/1.12 'Playfair Display',serif;margin:14px 0}.intro p{max-width:670px;margin:0 auto;color:var(--muted);font-size:15px}.country-strip{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}.country-strip span{padding:8px 13px;border:1px solid var(--line);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+    .explore{padding:22px clamp(18px,6vw,80px) 55px}.explore-inner{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:27px}.explore-label{font:600 19px 'Playfair Display',serif}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{cursor:pointer;border:1px solid #c9c4b8;background:transparent;padding:9px 13px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#47575a}.filter.active,.filter:hover{background:var(--ink);border-color:var(--ink);color:white}.search{border:1px solid #c9c4b8;background:transparent;padding:10px 13px;min-width:190px;font-size:12px;outline:none}.search:focus{border-color:var(--sea)}
+    .section{padding:82px clamp(18px,6vw,80px);position:relative;overflow:hidden}.section-inner{max-width:1240px;margin:auto}.section-kicker{display:flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}.section-kicker:before{content:"";display:inline-block;width:33px;height:1px;background:currentColor}.section-title{font:600 clamp(38px,6vw,68px)/1.03 'Playfair Display',serif;letter-spacing:-.035em;margin:15px 0 13px}.section-description{max-width:650px;font-size:14px;opacity:.8;margin:0 0 36px}
+    .beach{background:linear-gradient(135deg,#d9f0e7 0%,#b4e1da 49%,#f0dfc0 100%);color:#103b43}.beach .section-kicker{color:#0d6874}.beach .section-title{color:#0b3b45}.beach:after{content:"";position:absolute;right:-110px;top:-150px;width:420px;height:420px;border:1px solid rgba(13,101,113,.18);border-radius:50%;box-shadow:0 0 0 35px rgba(13,101,113,.045),0 0 0 70px rgba(13,101,113,.035);pointer-events:none}
+    .mountain{background:linear-gradient(140deg,#1c3032,#2b4642 60%,#52665b);color:#f1f0e7}.mountain .section-kicker{color:#c2d7c6}.mountain .section-title{color:#fff}.mountain .section-description{color:#d5e0d8}.mountain:before{content:"";position:absolute;right:-5%;top:-4%;width:58%;height:100%;opacity:.13;background:linear-gradient(135deg,transparent 50%,#dce4d9 50.2%,transparent 50.6%),linear-gradient(45deg,transparent 43%,#dce4d9 43.2%,transparent 43.6%);clip-path:polygon(0 100%,28% 22%,42% 54%,68% 0,100% 100%);pointer-events:none}
+    .heritage{background:radial-gradient(circle at 90% 15%,rgba(188,144,72,.13),transparent 25%),repeating-linear-gradient(0deg,rgba(103,67,43,.018) 0,rgba(103,67,43,.018) 1px,transparent 1px,transparent 5px),#eee3ce;color:#392d29}.heritage .section-kicker{color:var(--wine)}.heritage .section-title{font-family:'Cinzel',serif;color:#4a2929;font-size:clamp(32px,5.4vw,60px);letter-spacing:-.015em}.heritage .section-description{color:#705c4c}
+    .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;position:relative;z-index:1}.place-card{background:rgba(255,255,255,.78);overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(23,35,40,.09);transition:transform .25s,box-shadow .25s}.place-card:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(20,35,38,.2)}.mountain .place-card{background:#edf0e9;color:#243634;border-color:rgba(255,255,255,.18)}.heritage .place-card{background:#f8f0e1;border:1px solid rgba(106,41,44,.22);box-shadow:0 16px 38px rgba(78,48,30,.12)}.place-card[hidden]{display:none}.place-img-wrap{height:240px;position:relative;overflow:hidden;background:#b8c5bd}.place-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s;filter:saturate(.88)}.place-card:hover img{transform:scale(1.055)}.place-img-wrap:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(0deg,rgba(0,0,0,.4),transparent)}.place-number{position:absolute;top:14px;left:15px;z-index:1;color:#fff;font-size:10px;letter-spacing:.13em;text-shadow:0 1px 5px #000}.place-body{padding:22px 22px 21px}.place-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}.pill{font-size:9px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:5px 8px;background:#d7eee7;color:#0c5d64}.mountain .pill{background:#d7e2d7;color:#28493a}.heritage .pill{background:#ead9ba;color:#6b2e2f}.place-card h3{font:600 25px/1.1 'Playfair Display',serif;margin:0 0 10px}.heritage .place-card h3{font-family:'Cinzel',serif;font-size:20px}.place-card p{color:#667174;font-size:12px;line-height:1.7;margin:0 0 17px}.mountain .place-card p{color:#586763}.heritage .place-card p{color:#746354}.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid rgba(23,35,40,.12);padding-top:13px;font-size:10px;color:#667174}.heritage .card-foot{color:#806f5c}.map-link{font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#0e6973}.mountain .map-link{color:#315d4a}.heritage .map-link{color:#87383a}.map-link:hover{text-decoration:underline;text-underline-offset:4px}
+    .landlocked{max-width:1240px;margin:0 auto;padding:0 clamp(18px,6vw,80px) 65px}.notice{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;background:#e2e8e2;border-left:4px solid #537663;padding:22px 25px}.notice strong{font:600 22px 'Playfair Display',serif}.notice p{margin:5px 0 0;color:#586763;font-size:12px}.notice .tag{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#315d4a}
+    .planner{padding:83px 22px;background:#f7f3eb}.planner-inner{max-width:1060px;margin:auto;text-align:center}.planner h2{font:600 clamp(34px,5vw,54px)/1.1 'Playfair Display',serif;margin:12px 0}.planner p{color:var(--muted);max-width:640px;margin:0 auto 30px;font-size:14px}.planner-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.planner-links a{border:1px solid #bdb8ab;padding:12px 17px;font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:700}.planner-links a:hover{background:#1b3034;color:white;border-color:#1b3034}
+    .sources{padding:62px clamp(18px,6vw,80px);background:#e8dfcf}.sources-inner{max-width:1240px;margin:auto}.sources h2{font:600 27px 'Playfair Display',serif;margin:0 0 12px}.source-list{display:flex;gap:9px 20px;flex-wrap:wrap;font-size:11px;color:#63584a}.source-list a{text-decoration:underline;text-underline-offset:3px}.credits{margin-top:24px;padding-top:20px;border-top:1px solid rgba(50,40,30,.16);font-size:10px;line-height:1.9;color:#716554}.credits summary{cursor:pointer;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.credits ul{padding-left:17px}
+    footer{background:#15292e;color:#b9c9c4;padding:30px clamp(18px,6vw,80px);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:10px;letter-spacing:.1em;text-transform:uppercase}footer strong{font-family:'Cinzel',serif;color:#e0d4bc}
+    @media(max-width:850px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:720px}.nav{gap:14px}.nav a{font-size:10px}}
+    @media(max-width:600px){.topbar{padding:12px 17px}.nav{display:none;position:absolute;top:56px;left:0;right:0;background:var(--cream);padding:18px 22px 22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav.open{display:flex}.menu-btn{display:block;color:var(--ink)}.hero{min-height:78svh;padding:80px 23px 85px}.hero:before{background-position:57% center}.hero h1{font-size:53px}.hero p{font-size:14px}.hero-note{display:none}.intro{padding:67px 22px 55px}.section{padding:65px 17px}.cards{grid-template-columns:1fr;gap:17px}.place-img-wrap{height:225px}.place-body{padding:20px}.explore{padding:15px 17px 38px}.explore-inner{align-items:flex-start}.filters{gap:6px}.filter{font-size:9px;padding:8px 10px}.search{width:100%}.landlocked{padding:0 17px 45px}.notice{grid-template-columns:1fr;gap:10px}.heritage .section-title{font-size:35px}.planner{padding:65px 20px}.planner-links{flex-direction:column}.planner-links a{width:100%}footer{padding:25px 18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#start">SHQIPËRI <span>×</span> KOSOVË</a>
+    <nav class="nav" id="nav">
+      <a href="#kueste">Strände</a><a href="#gebirge">Gebirge</a><a href="#geschichte">Geschichte</a><a href="#entdecken">Alle Orte</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="start">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Zwei Länder · Unzählige Geschichten</div>
+        <h1>Entdecke<br><em>Albanien</em> &<br>Kosovo.</h1>
+        <p>Türkisblaues Meer, wilde Bergwelten und jahrhundertealte Städte. Eine Reise durch die schönsten Orte und Landschaften Südosteuropas.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#entdecken">Orte entdecken <span aria-hidden="true">&nbsp; ↓</span></a>
+          <a class="btn ghost" href="#geschichte">Auf den Spuren der Geschichte</a>
+        </div>
+      </div>
+      <div class="hero-note">ADRIA · ALPEN · BALKAN</div>
+    </section>
+
+    <section class="intro">
+      <div class="eyebrow">Mirë se vini · Willkommen</div>
+      <h2>Ein kleiner Teil des Balkans.<br>Eine große Vielfalt.</h2>
+      <p>Von der albanischen Riviera bis zu den Gipfeln der Verfluchten Berge: Diese Auswahl verbindet bekannte Highlights mit Orten, die sich besonders für Natur-, Kultur- und Entdeckungsreisen eignen.</p>
+      <div class="country-strip"><span>🇦🇱 Albanien</span><span>🇽🇰 Kosovo</span><span>Meer · Berge · Kultur</span></div>
+    </section>
+
+    <section class="explore" id="entdecken">
+      <div class="explore-inner">
+        <div class="explore-label">Finde deinen nächsten Lieblingsort</div>
+        <div class="filters" role="group" aria-label="Orte filtern">
+          <button class="filter active" data-filter="all">Alle</button>
+          <button class="filter" data-filter="beach">Strände</button>
+          <button class="filter" data-filter="mountain">Gebirge</button>
+          <button class="filter" data-filter="historic">Historisch</button>
+          <button class="filter" data-filter="albanien">Albanien</button>
+          <button class="filter" data-filter="kosovo">Kosovo</button>
+        </div>
+        <input class="search" id="search" type="search" placeholder="Ort suchen …" aria-label="Attraktionen durchsuchen">
+      </div>
+    </section>
+
+    <section class="section beach" id="kueste">
+      <div class="section-inner">
+        <div class="section-kicker">01 · Die Küste</div>
+        <h2 class="section-title">Salt in the air.<br>Sun on the skin.</h2>
+        <p class="section-description">Helle Kiesel, kleine Buchten und klares Ionisches Wasser. Hier bekommt die Website ihren Beach-Look: leichte Farben, türkisfarbene Akzente und sonnige Küstenbilder.</p>
+        <div class="cards">
+          <article class="place-card" data-tags="beach albanien" data-search="ksamil albanien strand inseln saranda ionisches meer">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ksamil_beach.jpg?width=1300" alt="Türkises Wasser und Strand in Ksamil"><span class="place-number">AL · 01</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Albanische Riviera</span><span class="pill">Strand</span></div><h3>Ksamil</h3><p>Feiner Strand, leuchtend türkisfarbenes Wasser und kleine Inseln direkt vor der Küste. Ksamil liegt nahe Saranda und zählt zu den bekanntesten Badeorten im Süden Albaniens.</p><div class="card-foot"><span>Südalbanien · Ionisches Meer</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ksamil+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="beach albanien" data-search="dhermi dhërmi albanien strand riviera">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Dhermi%20beach..JPG?width=1300" alt="Küste und Strand von Dhërmi"><span class="place-number">AL · 02</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Albanische Riviera</span><span class="pill">Küste</span></div><h3>Dhërmi</h3><p>Ein Küstenort zwischen steilen Hängen und tiefblauem Meer. Der Strand ist lang, das Wasser klar und die alte Ortschaft liegt oberhalb der Küste.</p><div class="card-foot"><span>Region Vlorë · Ionisches Meer</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Dhermi+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="beach albanien" data-search="gjipe beach schlucht strand albanien">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gjipe%20beach%2C%20Albania.JPG?width=1300" alt="Gjipe-Strand zwischen felsigen Hängen"><span class="place-number">AL · 03</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Bucht</span><span class="pill">Natur</span></div><h3>Gjipe Beach</h3><p>Eine eindrucksvolle Bucht zwischen hohen Felswänden. Der Strand liegt am Ende einer Schlucht und fühlt sich deutlich abgeschiedener an als die großen Badeorte.</p><div class="card-foot"><span>Zwischen Dhërmi und Himarë</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Gjipe+Beach+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="landlocked">
+      <div class="notice">
+        <div><strong>Und wie sieht es mit Stränden im Kosovo aus?</strong><p>Kosovo hat keinen Zugang zum Meer. Statt Meeresstränden findest du dort Seen, Flüsse und Berglandschaften – die Küsten-Highlights dieser Seite liegen deshalb in Albanien.</p></div>
+        <span class="tag">Kosovo · Binnenstaat</span>
+      </div>
+    </section>
+
+    <section class="section mountain" id="gebirge">
+      <div class="section-inner">
+        <div class="section-kicker">02 · Die Bergwelt</div>
+        <h2 class="section-title">Higher ground.<br>Wilder nature.</h2>
+        <p class="section-description">Steile Kalksteinwände, grüne Täler und klare Gebirgsflüsse. Der Mountain-Look bekommt dunkle Waldtöne, steinige Texturen und alpine Landschaften.</p>
+        <div class="cards">
+          <article class="place-card" data-tags="mountain albanien" data-search="theth albanische alpen nationalpark bergdorf">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Theth.jpg?width=1300" alt="Berglandschaft im Theth-Tal"><span class="place-number">AL · 04</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Albanische Alpen</span><span class="pill">Wandern</span></div><h3>Theth</h3><p>Ein Bergdorf inmitten der Albanischen Alpen. Rundherum liegen markante Gipfel, Wanderwege, Wasserfälle und traditionelle Steinhäuser – ein Ausgangspunkt für Touren in die Hochgebirgswelt.</p><div class="card-foot"><span>Nordalbanien · Shkodër</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Theth+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="mountain albanien" data-search="valbona tal nationalpark albanische alpen">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/ThethiValley.jpg?width=1300" alt="Grünes Tal in den Albanischen Alpen"><span class="place-number">AL · 05</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Albanische Alpen</span><span class="pill">Tal</span></div><h3>Valbona-Tal</h3><p>Ein weites Hochtal mit Bergwiesen und schroffen Gipfeln. Zusammen mit Theth gehört Valbona zu den bekanntesten Zielen für mehrtägige Wanderungen in Nordalbanien.</p><div class="card-foot"><span>Region Tropojë · Nordalbanien</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Valbona+Valley+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="mountain kosovo" data-search="rugova schlucht canyon peja kosovo gebirge">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rugova%20Canyon%20Kosovo.jpg?width=1300" alt="Felsige Rugova-Schlucht im Kosovo"><span class="place-number">XK · 01</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Verfluchte Berge</span><span class="pill">Schlucht</span></div><h3>Rugova-Schlucht</h3><p>Eine tiefe Schlucht westlich von Peja, umgeben von steilen Felswänden und Berglandschaften. Die Region ist beliebt für Naturausflüge, Wanderungen und Klettertouren.</p><div class="card-foot"><span>Westkosovo · Peja</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Rugova+Canyon+Kosovo" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="mountain kosovo" data-search="sharr gebirge brezovica ski kosovo nationalpark">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rugova%20Canion.jpg?width=1300" alt="Gebirgslandschaft im Westen Kosovos"><span class="place-number">XK · 02</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Šar-Gebirge</span><span class="pill">Natur</span></div><h3>Šar-Gebirge & Brezovica</h3><p>Hohe Gipfel, Wälder und Bergwiesen prägen den Süden Kosovos. Rund um Brezovica ist die Landschaft besonders für Bergtouren und im Winter für Wintersport bekannt.</p><div class="card-foot"><span>Südkosovo · Region Prizren</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Brezovica+Kosovo" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="mountain kosovo" data-search="mirusha wasserfälle wasserfall kosovo">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mirusha%20waterfall%20and%20its.jpg?width=1300" alt="Wasserfall in der Mirusha-Schlucht"><span class="place-number">XK · 03</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Wasser & Felsen</span><span class="pill">Naturpark</span></div><h3>Mirusha-Wasserfälle</h3><p>Eine Kette von Wasserfällen und natürlichen Becken in einer felsigen Landschaft. Besonders eindrucksvoll ist der Wechsel aus Wasser, Kalkstein und grüner Vegetation.</p><div class="card-foot"><span>Zentralkosovo · Mirusha</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Mirusha+Waterfalls+Kosovo" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section heritage" id="geschichte">
+      <div class="section-inner">
+        <div class="section-kicker">03 · Alte Städte & Kulturerbe</div>
+        <h2 class="section-title">Stein, Geschichte<br>& alte Legenden.</h2>
+        <p class="section-description">Enge Gassen, osmanisch geprägte Häuser, Burgen und antike Ruinen. Hier wechselt die Seite bewusst in einen historischen albanischen Stil – mit warmem Pergament, dunklem Rot und goldenen Details.</p>
+        <div class="cards">
+          <article class="place-card" data-tags="historic albanien" data-search="berat stadt tausend fenster burg unesco albanien">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/The%20old%20city%20of%20Berat.jpg?width=1300" alt="Historische Häuser der Altstadt von Berat"><span class="place-number">AL · 06</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">UNESCO-Welterbe</span><span class="pill">Altstadt</span></div><h3>Berat – Stadt der 1.000 Fenster</h3><p>Weiße osmanisch geprägte Häuser schmiegen sich an den Hang unterhalb der Burg. Die historischen Viertel Mangalem und Gorica machen Berat zu einem der bekanntesten Stadtbilder Albaniens.</p><div class="card-foot"><span>Südalbanien · Osum-Tal</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Berat+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="historic albanien" data-search="gjirokaster gjirokastër stadt stein burg unesco">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gjirokaster%20old%20town.jpg?width=1300" alt="Steinerne Altstadt von Gjirokastër"><span class="place-number">AL · 07</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">UNESCO-Welterbe</span><span class="pill">Steinstadt</span></div><h3>Gjirokastër</h3><p>Die „Stadt aus Stein“ ist berühmt für ihre Dächer aus Steinplatten, die engen Gassen und die große Burg über der Altstadt. Ein Ort mit unverwechselbarer Architektur und viel Geschichte.</p><div class="card-foot"><span>Südalbanien · Drino-Tal</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Gjirokaster+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="historic albanien" data-search="butrint antike ruinen archäologie unesco albanien">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Butrint%20ruins.jpg?width=1300" alt="Antike Ruinen im Nationalpark Butrint"><span class="place-number">AL · 08</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">UNESCO-Welterbe</span><span class="pill">Antike</span></div><h3>Butrint</h3><p>Eine archäologische Landschaft mit Spuren aus griechischer, römischer, byzantinischer und venezianischer Zeit. Die Ruinen liegen inmitten von Feuchtgebieten und mediterraner Natur.</p><div class="card-foot"><span>Südalbanien · nahe Ksamil</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Butrint+National+Park+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="historic albanien" data-search="kruja krujë burg bazar skanderbeg albanien">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kruja%20Castle%20Albania.JPG?width=1300" alt="Burg von Krujë in Albanien"><span class="place-number">AL · 09</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Mittelalter</span><span class="pill">Skanderbeg</span></div><h3>Krujë & die Burg</h3><p>Die Burgstadt ist eng mit Skanderbeg verbunden, der im 15. Jahrhundert den Widerstand gegen die Osmanen anführte. Im alten Basar findest du traditionelles Handwerk und historische Atmosphäre.</p><div class="card-foot"><span>Zentralalbanien · nahe Tirana</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Kruje+Castle+Albania" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="historic kosovo" data-search="prizren altstadt festung steinbrücke sinan pasha moschee liga">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Prizren%20Fortress.jpg?width=1300" alt="Festung über der Altstadt von Prizren"><span class="place-number">XK · 04</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Historische Stadt</span><span class="pill">Altstadt</span></div><h3>Prizren</h3><p>Eine der bekanntesten historischen Städte Kosovos: die alte Steinbrücke, Moscheen, traditionelle Häuser und die Festung hoch über der Stadt prägen das Stadtbild. 1878 tagte hier die Liga von Prizren.</p><div class="card-foot"><span>Südkosovo · Bistrica-Fluss</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Prizren+Kosovo" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+          <article class="place-card" data-tags="historic kosovo" data-search="ulpiana archäologischer park römisch kosovo">
+            <div class="place-img-wrap"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/ULPIANA.jpg?width=1300" alt="Archäologische Ausgrabungsstätte Ulpiana"><span class="place-number">XK · 05</span></div>
+            <div class="place-body"><div class="place-meta"><span class="pill">Archäologie</span><span class="pill">Römische Zeit</span></div><h3>Ulpiana</h3><p>Eine bedeutende archäologische Stätte nahe Pristina. Die Überreste der antiken Stadt geben Einblicke in das Leben in der römischen und spätantiken Zeit auf dem Gebiet des heutigen Kosovo.</p><div class="card-foot"><span>Nahe Pristina · Kosovo</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ulpiana+Archaeological+Park+Kosovo" target="_blank" rel="noopener">Karte ↗</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="planner">
+      <div class="planner-inner">
+        <div class="eyebrow">Deine Reise beginnt hier</div>
+        <h2>Welcher Ort ist deiner?</h2>
+        <p>Ob Badeurlaub, Wanderreise oder ein Ausflug in die Geschichte – öffne die Karte und plane deine Route. Saison, Wetter, Zufahrt und lokale Regeln solltest du vor der Anreise immer prüfen.</p>
+        <div class="planner-links">
+          <a href="https://www.google.com/maps/search/?api=1&query=Albanian+Riviera" target="_blank" rel="noopener">Albanische Riviera ↗</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Albanian+Alps" target="_blank" rel="noopener">Albanische Alpen ↗</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Tourist+attractions+Kosovo" target="_blank" rel="noopener">Kosovo entdecken ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources">
+      <div class="sources-inner">
+        <h2>Weiter entdecken & Quellen</h2>
+        <div class="source-list">
+          <a href="https://akt.gov.al/en/" target="_blank" rel="noopener">Offizielle Tourismus-Website Albaniens</a>
+          <a href="https://destinationkosovo.com/attractions/" target="_blank" rel="noopener">Destination Kosovo · Attraktionen</a>
+          <a href="https://www.unesco.org/en" target="_blank" rel="noopener">UNESCO</a>
+          <a href="https://butrint.al/" target="_blank" rel="noopener">Nationalpark Butrint</a>
+          <a href="https://kosovo.travel/" target="_blank" rel="noopener">Kosovo Travel</a>
+        </div>
+        <details class="credits">
+          <summary>Bildnachweise & Lizenzen anzeigen</summary>
+          <ul>
+            <li>Ksamil: DieliAlla, Wikimedia Commons, CC0 · <a href="https://commons.wikimedia.org/wiki/File:Ksamil_beach.jpg" target="_blank" rel="noopener">Bildquelle</a>.</li>
+            <li>Dhërmi: Gerd 72, Wikimedia Commons, gemeinfrei · <a href="https://commons.wikimedia.org/wiki/File:Dhermi_beach..JPG" target="_blank" rel="noopener">Bildquelle</a>.</li>
+            <li>Gjipe: Pudelek, Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Gjipe_beach,_Albania.JPG" target="_blank" rel="noopener">Bildquelle und Lizenz</a>.</li>
+            <li>Theth: Taulanthoxha, Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Theth.jpg" target="_blank" rel="noopener">Bildquelle und Lizenz</a>.</li>
+            <li>Valbona-Tal: Albinfo, Wikimedia Commons, CC BY-SA 2.5 · <a href="https://commons.wikimedia.org/wiki/File:ThethiValley.jpg" target="_blank" rel="noopener">Bildquelle</a>.</li>
+            <li>Rugova: Tom Turbo, Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Rugova_Canyon_Kosovo.jpg" target="_blank" rel="noopener">Bildquelle und Lizenz</a>.</li>
+            <li>Mirusha: Veton Kastrati, Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Mirusha_waterfall_and_its.jpg" target="_blank" rel="noopener">Bildquelle und Lizenz</a>.</li>
+            <li>Berat: Ivan Koev, Wikimedia Commons, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:The_old_city_of_Berat.jpg" target="_blank" rel="noopener">Bildquelle</a>.</li>
+            <li>Gjirokastër: Radosław Botev, Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Gjirokaster_old_town.jpg" target="_blank" rel="noopener">Bildquelle und Lizenz</a>.</li>
+            <li>Butrint: Indridyrmishi, Wikimedia Commons, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Butrint_ruins.jpg" target="_blank" rel="noopener">Bildquelle</a>.</li>
+            <li>Krujë: Brams, Wikimedia Commons, gemeinfrei · <a href="https://commons.wikimedia.org/wiki/File:Kruja_Castle_Albania.JPG" target="_blank" rel="noopener">Bildquelle</a>.</li>
+            <li>Prizren: Amer Miftari, Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Prizren_Fortress.jpg" target="_blank" rel="noopener">Bildquelle und Lizenz</a>.</li>
+            <li>Ulpiana: Arben Llapashtica, Wikimedia Commons, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:ULPIANA.jpg" target="_blank" rel="noopener">Bildquelle</a>.</li>
+          </ul>
+          <p>Die Bilder werden von Wikimedia Commons geladen. Bitte prüfe vor einer Weiterverwendung die jeweilige Lizenz und die dort angegebenen Bedingungen.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer><strong>Shqipëri × Kosovë</strong><span>Strände · Berge · Geschichte</span><span>Eine Entdeckungsseite</span></footer>
+  <script>
+    const filterButtons = document.querySelectorAll('.filter');
+    const cards = document.querySelectorAll('.place-card');
+    const searchBox = document.getElementById('search');
+    let activeFilter = 'all';
+    function applyFilters() {
+      const term = searchBox.value.trim().toLocaleLowerCase('de');
+      cards.forEach(card => {
+        const tags = (card.dataset.tags || '').split(' ');
+        const text = (card.dataset.search || '').toLocaleLowerCase('de') + ' ' + card.innerText.toLocaleLowerCase('de');
+        const typeMatch = activeFilter === 'all' || tags.includes(activeFilter);
+        const searchMatch = !term || text.includes(term);
+        card.hidden = !(typeMatch && searchMatch);
+      });
+    }
+    filterButtons.forEach(button => button.addEventListener('click', () => {
+      activeFilter = button.dataset.filter;
+      filterButtons.forEach(item => item.classList.toggle('active', item === button));
+      applyFilters();
+    }));
+    searchBox.addEventListener('input', applyFilters);
+    const menuButton = document.getElementById('menuBtn');
+    const nav = document.getElementById('nav');
+    menuButton.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.textContent = open ? '×' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = '☰';
+    }));
+  </script>
+</body>
+</html>
